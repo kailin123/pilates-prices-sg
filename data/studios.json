@@ -1,6 +1,6 @@
 {
   "currency": "SGD",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "studios": [
     {
       "id": "pilates-fitness",
@@ -173,12 +173,12 @@
         {
           "type": "drop-in",
           "label": "Single class",
-          "price": 36
+          "price": 37
         },
         {
           "type": "intro",
           "label": "Intro pack",
-          "price": 49
+          "price": 51
         },
         {
           "type": "pack",
@@ -208,7 +208,7 @@
           "sourceUrl": "https://kxpilates.com/sg"
         }
       ],
-      "lastChecked": "2026-11-27",
+      "lastChecked": "2026-12-01",
       "sourceUrl": "https://kxpilates.com/sg",
       "confidence": "verified",
       "notes": "Prices compiled from listings; confirm on the SG booking site before purchase.",
